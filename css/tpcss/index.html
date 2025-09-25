@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css</title>
+
+    <link rel="stylesheet" href="./tp.css">
+
+</head>
+
+<body>
+    <header>
+        <img src="./debby-ryan-4.jpg" alt="debby">
+        <h1>Debby Ryan</h1>
+        <h2>Actriz, Cantante y Compositora</h2>
+    </header>
+    <main>
+        <section>
+            <h2>Acerca de mi</h2>
+            <p>Soy una actriz, cantante y compositora estadounidense. Comence a actuar en teatros profesionales a los 7
+                años de edad. En 2007 actue en Barney & Friends, en el mismo año Disney me contrato. En 2008-2011 actue
+                en
+                The Suite Life on Deck y en 2010 actue en 16 wishes donde interprete a Abby Jensen. En 2011 se estreno
+                mi
+                propia serie de Disney, Jessie, donde tuve el papel de Jessie Prescott. En 2012 se estreno Radio Rebel
+                donde
+                tuve mi papel de Tara Adams. En 2018 hice mi papel de Patty
+                Bladell en Insatiable, una serie de Netflix. De ahi en adelante estuve en muchas series y peliculas,
+                dando
+                mi personaje y haciendo doblaje. Recientemente hice el papel de Jillian Fletcher en American Horror
+                Stories.
+            </p>
+
+            <ul>
+                <li><strong>Email:</strong>DebbyRyan@gmail.com</li>
+                <li><strong>Ubicacion:</strong>Alabama, Estados Unidos</li>
+                <li><strong>Experiencia:</strong>25 años</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Contacto</h2>
+            <form action="contacto">
+                <div>
+                    <label for="nombre">Nombre completo</label> <br>
+                    <input type="text" name="nombre" id="nombre" placeholder="Escribe tu nombre completo" required>
+                </div>
+                <div>
+                    <label for="email">Correo electronico</label> <br>
+                    <input type="email" name="email" id="email" placeholder="ejemplo@correo.com" required>
+                </div>
+                <div>
+                    <label for="contraseña">Contraseña</label> <br>
+                    <input type="password" name="contraseña" id="contraseña" placeholder="Escriba su contraseña"
+                        max="15" min="8" required>
+                </div>
+                <div>
+                    <label for="telefono">Telefono</label> <br>
+                    <input type="text" name="telefono" id="telefono" placeholder="Opcional">
+                </div>
+                <div>
+                    <label for="pais">Pais</label> <br>
+                    <select name="pais" id="pais">
+                        <option value="Argentina">Argentina</option>
+                        <option value="Bolivia">Bolivia</option>
+                        <option value="Brasil">Brasil</option>
+                        <option value="Chile">Chile</option>
+                        <option value="Colombia">Colombia</option>
+                        <option value="Ecuador">Ecuador</option>
+                        <option value="Paraguay">Paraguay</option>
+                        <option value="Uruguay">Uruguay</option>
+                        <option value="Venezuela">Venezuela</option>
+                        <option value="México">México</option>
+                        <option value="Canadá">Canadá</option>
+                        <option value="Estados Unidos">Estados Unidos</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="intereses">Intereses</label> <br>
+                    <input type="text" name="intereses" id="intereses">
+                </div>
+                <div>
+                    <label for="acepto">Acepto los terminos y condiciones</label> <br>
+                    <input type="checkbox" name="acepto" id="acepto">
+                </div>
+                <div class="contenedor-btn">
+                    <button type="submit" class="btn" id="btn-contacto">Contactar</button>
+                    <button class="btn" id="btn-portafolio">Portafolio</button>
+                </div>
+            </form>
+        </section>
+    </main>
+</body>
+
+</html>

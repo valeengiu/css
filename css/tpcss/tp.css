@@ -1,0 +1,62 @@
+img {
+    border-radius: 50%;
+}
+
+/*encabezado*/
+header {
+    border-bottom: 2px solid palevioletred;
+    text-align: center ;
+}
+
+main{
+    width: 700px; /*define el ancho de main*/
+    margin: 0 auto; /*margenes*//*0 es aplicado al top y al buttom*//*auto=automatico*/
+    border: 2px solid rgb(240, 201, 214);
+}
+
+/*selector por decendencia*/
+main ul {
+    list-style: none;
+    border: 2px solid rgb(182, 182, 182);
+    border-radius: 5px;
+    background-color: rgb(250, 245, 248);
+}
+
+main ul li {
+    border-bottom: 1px solid rgb(182, 182, 182);
+    padding: 8px;
+}
+
+/*formulario*/
+input[type="text"],
+input[type="password"],
+input[type="email"],
+select,
+textarea {
+    width: 95%;
+    border: 2px solid gray;
+    border-radius: 6px;
+    padding: 5px;
+}
+
+/*dasher hace una linea no continua*/
+.contenedor-btn {
+    border-top: 2px dashed gray;
+}
+
+/* . selector por clases*/
+.btn {
+    border: 2px solid rgb(0, 0, 0);
+    border-radius: 5px;
+    font-weight: 500;
+    padding: 4px;
+}
+
+/*# es el signo para seleccionar un ID*/
+#btn-contacto {
+    background-color: lightblue;
+}
+
+#btn-portafolio {
+    background-color: lightpink;
+}
