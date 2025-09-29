@@ -1,0 +1,88 @@
+/*le da estilo a la letra*/
+body {
+    font-family: "Playfair Display", serif;
+}
+
+/*el border-raduis redondea la imagen*/
+img {
+    border-radius: 50%;
+}
+
+/*encabezado*/
+header {
+    /*border es el borde y bottom es abajo, por lo que border-bottom en el header crea una linea o borde en la parte de abajo */
+    border-bottom: 2px solid palevioletred;
+    /*alinea el texto al centro*/
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/*El font-style: italic hace que la letra se ponga de costado*/
+h2 {
+    font-style: italic;
+}
+
+main {
+    width: 700px;
+    /*define el ancho de main*/
+    margin: 0 auto;
+    /*margenes*/
+    /*0 es aplicado al top y al buttom*/
+    /*auto=automatico*/
+    border: 2px solid rgb(240, 201, 214);
+    /*box-shadow es el sombreado*/
+    box-shadow: 8px 7px 5px 0px #FFE2F9;
+    padding: 5px;
+}
+
+/*selector por decendencia*/
+main ul {
+    list-style: none;
+    border: 2px solid rgb(182, 182, 182);
+    border-radius: 5px;
+    background-color: rgb(250, 245, 248);
+}
+
+main ul li {
+    /*border-buttom define los bordes de abajo*/
+    border-bottom: 1px solid rgb(182, 182, 182);
+    padding: 8px;
+}
+
+/*formulario*/
+input[type="text"],
+input[type="password"],
+input[type="email"],
+select,
+textarea {
+    width: 95%;
+    border: 2px solid gray;
+    border-radius: 6px;
+    padding: 5px;
+}
+
+/*dashed hace una linea no continua*/
+.contenedor-btn {
+    border-top: 2px dashed gray;
+}
+
+/* . selector por clases*/
+.btn {
+    border: 2px solid rgb(0, 0, 0);
+    border-radius: 5px;
+    font-weight: 500;
+    /*el padding se usa para separar la parte interior*/
+    padding: 4px;
+}
+
+/*# es el signo para seleccionar un ID*/
+#btn-contacto {
+    background-color: lightblue;
+}
+
+/*el background-color le da el color de fondo*/
+/*el margin es el margen exterior*/
+#btn-portafolio {
+    background-color: lightpink;
+    margin-top: 10px;
+}

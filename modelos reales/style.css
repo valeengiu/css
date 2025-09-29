@@ -1,0 +1,10 @@
+main div p{
+    font-family: "Bebas Neue", sans-serif;
+}
+
+button{
+    color: white;
+    background-color: red;
+    border: red;
+    padding: 8px;
+}
